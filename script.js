@@ -143,6 +143,8 @@ function renderAll() {
   /* --- الأعمال --- */
   $('workEyebrow').textContent = L(S.work.eyebrow);
   $('workHeading').textContent = L(S.work.heading);
+  const workIntro = $('workIntro');
+  if (workIntro) workIntro.textContent = L(S.work.intro);
 
   const workGrid = $('workGrid');
   workGrid.innerHTML = '';
@@ -220,6 +222,7 @@ function renderAll() {
   /* واتساب — يظهر كـ "قريباً" حتى يُضاف الرقم */
   const waBtn = $('contactWaBtn');
   const waNum = (S.contact.whatsapp || '').replace(/[^\d]/g, '');
+  waBtn.hidden = !waNum;
   if (waNum) {
     waBtn.href = 'https://wa.me/' + waNum;
     waBtn.target = '_blank';
