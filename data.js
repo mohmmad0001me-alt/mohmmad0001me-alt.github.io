@@ -3,7 +3,7 @@
    كل محتوى الموقع يُقرأ من هنا، ويمكن تعديله من لوحة الأدمن
    =========================================================== */
 
-const STORAGE_KEY = 'ahmed_site_content_v4';
+const STORAGE_KEY = 'crowncraft_site_content_v5';
 const AUTH_KEY = 'ahmed_site_auth';
 
 /* ---------- المحتوى الافتراضي ---------- */
@@ -38,23 +38,22 @@ const DEFAULT_CONTENT = {
   },
 
   about: {
-    eyebrow: { ar: 'نبذة', en: 'Profile' },
-    heading: { ar: 'من التخطيط إلى الإطلاق', en: 'From planning to launch' },
+    eyebrow: { ar: 'نبذة عني', en: 'About me' },
+    heading: { ar: 'تطوير مستقل، بتواصل مباشر', en: 'Independent development, direct communication' },
     paragraphs: [
-      { ar: 'CrownCraft Web استوديو مستقل لتصميم وتطوير مواقع الويب، يعمل على تحويل الأفكار إلى تجربة رقمية واضحة وسريعة وسهلة الاستخدام.', en: 'CrownCraft Web is an independent web design and development studio focused on turning ideas into clear, fast and usable digital experiences.' },
-      { ar: 'نغطي مراحل المشروع من دراسة المتطلبات وتصميم الواجهة إلى التطوير والنشر، ونقدّم حلولاً متوافقة مع احتياجات كل نشاط.', en: 'We cover each stage from requirements and interface design through development and deployment, delivering solutions aligned with each business.' }
+      { ar: 'أنا محمد، مطور مواقع مستقل وأعمل تحت اسم CrownCraft Web. أتعاون مباشرة مع أصحاب المشاريع لفهم احتياجاتهم وتحويلها إلى موقع واضح وسهل الاستخدام.', en: "I'm Mohammed, an independent web developer working under the name CrownCraft Web. I work directly with business owners to understand their needs and turn them into clear, easy-to-use websites." },
+      { ar: 'أركز على مواقع الشركات والصفحات التعريفية وتجديد المواقع القائمة. قبل البدء، نتفق على الصفحات والوظائف والتكلفة والموعد، وأوضح ما يمكن تنفيذه ضمن نطاق المشروع.', en: 'My focus is on business websites, landing pages and website refreshes. Before work begins, we agree on the pages, features, price and timeline, and I explain what can realistically be delivered within the project scope.' }
     ],
     bullets: [
-      { ar: 'تصميم واجهات الاستخدام ثم تحويلها إلى كود مطابق', en: 'Interface design, then faithfully implemented code' },
-      { ar: 'تطوير الواجهة الأمامية بـ HTML و CSS و JavaScript', en: 'Front-end development in HTML, CSS and JavaScript' },
-      { ar: 'بناء الخلفية وقواعد البيانات بـ PHP و MySQL', en: 'Backend and databases in PHP and MySQL' },
-      { ar: 'تحسين الأداء والأمان وتهيئة محركات البحث', en: 'Performance, security and search engine optimization' }
+      { ar: 'تواصل مباشر معي طوال المشروع', en: 'Direct communication with me throughout the project' },
+      { ar: 'نطاق عمل وتكلفة واضحان قبل البدء', en: 'Clear scope and pricing before work starts' },
+      { ar: 'مراجعة التصميم والتجاوب قبل التسليم', en: 'Design and responsive-layout review before handover' }
     ],
     info: [
-      { label: { ar: 'التخصص', en: 'Specialty' }, value: { ar: 'تصميم وتطوير مواقع الويب', en: 'Web design & development' } },
-      { label: { ar: 'التقنيات', en: 'Technologies' }, value: { ar: 'HTML · CSS · JS · PHP · MySQL', en: 'HTML · CSS · JS · PHP · MySQL' } },
-      { label: { ar: 'طريقة العمل', en: 'Working style' }, value: { ar: 'عمل مستقل ومباشر', en: 'Independent, direct collaboration' } },
-      { label: { ar: 'الحالة', en: 'Availability' }, value: { ar: 'متاح لمشاريع جديدة', en: 'Open to new projects' }, highlight: true }
+      { label: { ar: 'الصفة', en: 'Role' }, value: { ar: 'مطور مواقع مستقل', en: 'Independent web developer' } },
+      { label: { ar: 'التركيز', en: 'Focus' }, value: { ar: 'مواقع الشركات والصفحات التعريفية', en: 'Business websites and landing pages' } },
+      { label: { ar: 'التقنيات الأساسية', en: 'Core technologies' }, value: { ar: 'HTML · CSS · JavaScript', en: 'HTML · CSS · JavaScript' } },
+      { label: { ar: 'التواصل', en: 'Communication' }, value: { ar: 'مباشر مع المطور', en: 'Direct with the developer' }, highlight: true }
     ]
   },
 
@@ -62,82 +61,52 @@ const DEFAULT_CONTENT = {
     eyebrow: { ar: 'الخدمات', en: 'Services' },
     heading: { ar: 'ما أقدّمه', en: 'What I offer' },
     intro: {
-      ar: 'أعمل على نطاق محدّد من الخدمات بهدف واحد: موقع يخدم غرضه ويعمل بكفاءة لسنوات.',
-      en: 'I focus on a defined set of services with a single objective: a website that serves its purpose and keeps performing for years.'
+      ar: 'خدمات واضحة للمشاريع التي تحتاج إلى حضور رقمي مرتب وتجربة استخدام سهلة.',
+      en: 'Focused services for businesses that need a clear online presence and an easy-to-use website.'
     },
     items: [
       {
-        title: { ar: 'تصميم واجهات المواقع', en: 'Website Design' },
-        desc: { ar: 'تصميم عصري متوافق مع مختلف أحجام الشاشات، يبدأ من دراسة المحتوى ثم نموذج أولي يُعتمد قبل التنفيذ.', en: 'Contemporary, responsive design that begins with content analysis and an approved prototype before any implementation.' },
-        tags: ['UI/UX', 'Wireframes', 'Design System', 'Responsive']
+        title: { ar: 'مواقع الشركات والخدمات', en: 'Business Websites' },
+        desc: { ar: 'موقع تعريفي مرتب يساعد الزائر على فهم خدماتك والتعرف على نشاطك والوصول إليك بسهولة.', en: 'A clear business website that helps visitors understand your services, learn about your business and contact you easily.' },
+        tags: ['HTML', 'CSS', 'JavaScript', 'Responsive']
       },
       {
-        title: { ar: 'تطوير المواقع التعريفية', en: 'Corporate Websites' },
-        desc: { ar: 'مواقع الشركات والمؤسسات، سريعة التحميل ومهيّأة لمحركات البحث، مع لوحة تحكم لإدارة المحتوى.', en: 'Company and institutional websites — fast, search-engine ready, with a content management panel.' },
-        tags: ['HTML', 'CSS', 'JavaScript', 'PHP']
+        title: { ar: 'الصفحات التعريفية وصفحات الهبوط', en: 'Landing Pages' },
+        desc: { ar: 'صفحات مركزة لخدمة أو حملة محددة، برسالة واضحة ودعوة مباشرة للتواصل أو طلب عرض سعر.', en: 'Focused pages for a specific service or campaign, with a clear message and a direct call to enquire or request a quote.' },
+        tags: ['Landing Pages', 'Mobile-first', 'Contact CTA']
       },
       {
-        title: { ar: 'المتاجر الإلكترونية', en: 'E-commerce' },
-        desc: { ar: 'واجهات متاجر وصفحات منتجات منظمة، مع تنفيذ الوظائف المتفق عليها حسب متطلبات المشروع.', en: 'Well-organized storefronts and product pages, with functionality implemented to the agreed project requirements.' },
-        tags: ['PHP', 'MySQL', 'Payments', 'Admin Panel']
-      },
-      {
-        title: { ar: 'الأنظمة ولوحات التحكم', en: 'Systems & Dashboards' },
-        desc: { ar: 'صفحات ولوحات واجهة مخصصة للمشروعات التي تتطلب عرض البيانات وإدارتها، بعد تحديد المتطلبات.', en: 'Custom interfaces for projects that need to display and manage information, after requirements are defined.' },
-        tags: ['PHP', 'MySQL', 'Roles', 'Reporting']
+        title: { ar: 'تجديد المواقع الحالية', en: 'Website Refresh' },
+        desc: { ar: 'تحسين مظهر الموقع الحالي وتنظيم محتواه وتجربة استخدامه على الهاتف والكمبيوتر.', en: 'Improve the look, content structure and user experience of an existing website across mobile and desktop.' },
+        tags: ['Redesign', 'Responsive UI', 'Content Structure']
       }
     ]
   },
 
   skills: {
     eyebrow: { ar: 'القدرات التقنية', en: 'Capabilities' },
-    heading: { ar: 'من التصميم إلى النشر', en: 'From design to deployment' },
+    heading: { ar: 'تركيز على أساسيات الويب', en: 'Focused on the web essentials' },
     cards: [
       {
         icon: 'design',
-        title: { ar: 'تصميم الواجهات', en: 'Interface Design' },
-        desc: { ar: 'تصميم واجهات واضحة وتجربة استخدام مدروسة، مع نظام تصميم متجاوب جاهز للتنفيذ.', en: 'Clear interfaces and considered user experience, with a responsive design system ready for build.' },
-        tags: ['Figma', 'Wireframes', 'Design System', 'Responsive']
+        title: { ar: 'تنسيق وتجربة الواجهة', en: 'Interface & Layout' },
+        desc: { ar: 'تنظيم المحتوى والأقسام لبناء تجربة واضحة ومتناسقة وسهلة التصفح.', en: 'Organising content and page sections into a clear, consistent and easy-to-navigate experience.' },
+        tags: ['Layout', 'Responsive Design', 'UI']
       },
       {
         icon: 'frontend',
-        title: { ar: 'الواجهة الأمامية', en: 'Frontend' },
-        desc: { ar: 'كود HTML و CSS دقيق ومتجاوب، مع JavaScript لتفاعل سلس دون مكتبات ثقيلة.', en: 'Precise, responsive HTML and CSS, with JavaScript for smooth interaction without heavy libraries.' },
-        tags: ['HTML5', 'CSS3', 'JavaScript', 'Tailwind']
+        title: { ar: 'تطوير الواجهة الأمامية', en: 'Front-end Development' },
+        desc: { ar: 'بناء صفحات الويب باستخدام HTML وCSS وJavaScript مع الاهتمام بالتوافق مع الشاشات المختلفة.', en: 'Building web pages with HTML, CSS and JavaScript, with attention to different screen sizes.' },
+        tags: ['HTML5', 'CSS3', 'JavaScript']
       },
       {
-        icon: 'backend',
-        title: { ar: 'الخلفية بـ PHP', en: 'Backend in PHP' },
-        desc: { ar: 'منطق تطبيق منظّم، جلسات وتسجيل دخول، وواجهات REST API آمنة.', en: 'Well-structured application logic, sessions and authentication, and secure REST APIs.' },
-        tags: ['PHP', 'Sessions', 'REST API', 'Composer']
-      },
-      {
-        icon: 'data',
-        title: { ar: 'قواعد البيانات', en: 'Databases' },
-        desc: { ar: 'تصميم جداول مُطبَّعة، واستعلامات محسّنة، وربط آمن بـ MySQL عبر Prepared Statements.', en: 'Normalized schemas, optimized queries, and secure MySQL access via prepared statements.' },
-        tags: ['MySQL', 'Joins', 'Indexing', 'PDO']
-      },
-      {
-        icon: 'security',
-        title: { ar: 'الأمان والأداء', en: 'Security & Performance' },
-        desc: { ar: 'حماية من ثغرات الحقن والسيناريو العابر، وضغط الأصول، وتفعيل التخزين المؤقت.', en: 'Protection against injection and cross-site scripting, asset compression, and caching.' },
-        tags: ['SQLi / XSS', 'HTTPS', 'Caching', 'Core Web Vitals']
-      },
-      {
-        icon: 'deploy',
-        title: { ar: 'النشر والاستضافة', en: 'Deployment & Hosting' },
-        desc: { ar: 'رفع الموقع على الخادم، وربط النطاق، وتفعيل شهادة الأمان، وجدولة النسخ الاحتياطي.', en: 'Server deployment, domain configuration, security certificates, and scheduled backups.' },
-        tags: ['cPanel', 'SSL', 'DNS', 'Git']
+        icon: 'mobile',
+        title: { ar: 'التجاوب والاختبار', en: 'Responsive Checks' },
+        desc: { ar: 'مراجعة العرض والتنقل والروابط على أحجام شاشات مختلفة قبل تسليم الموقع.', en: 'Reviewing layout, navigation and links across screen sizes before handover.' },
+        tags: ['Mobile', 'Desktop', 'Browser Checks']
       }
     ],
-    bars: [
-      { label: 'HTML5 / CSS3', value: 98 },
-      { label: 'JavaScript', value: 92 },
-      { label: 'PHP', value: 90 },
-      { label: 'MySQL / SQL', value: 88 },
-      { label: 'UI/UX Design', value: 85 },
-      { label: 'Performance & SEO', value: 86 }
-    ]
+    bars: []
   },
 
   work: {
@@ -149,7 +118,7 @@ const DEFAULT_CONTENT = {
         tag: 'E-commerce',
         title: { ar: 'نموذج متجر إلكتروني', en: 'E-commerce Concept' },
         desc: { ar: 'تصور واجهة متجر إلكتروني يوضح طريقة عرض المنتجات والتنقل بين الأقسام.', en: 'A storefront interface concept showing product presentation and clear category navigation.' },
-        tech: ['PHP', 'MySQL', 'JavaScript'],
+        tech: ['HTML', 'CSS', 'JavaScript'],
         image: '',
         link: '',
         mockup: 'chart'
@@ -159,7 +128,7 @@ const DEFAULT_CONTENT = {
         tag: 'Corporate',
         title: { ar: 'نموذج موقع عقاري', en: 'Real Estate Concept' },
         desc: { ar: 'تصور لموقع عقاري يعرض الوحدات بترتيب واضح مع تجربة تصفح سهلة.', en: 'A real-estate website concept with clearly organized listings and a simple browsing experience.' },
-        tech: ['HTML', 'CSS', 'PHP'],
+        tech: ['HTML', 'CSS', 'JavaScript'],
         image: '',
         link: '',
         mockup: 'phone'
@@ -169,7 +138,7 @@ const DEFAULT_CONTENT = {
         tag: 'Web Application',
         title: { ar: 'نموذج نظام حجوزات', en: 'Booking System Concept' },
         desc: { ar: 'تصور لواجهة نظام حجوزات يوضح خطوات الحجز ولوحة معلومات مبسطة.', en: 'A booking interface concept illustrating the booking flow and a simple dashboard.' },
-        tech: ['PHP', 'MySQL', 'Chart.js'],
+        tech: ['HTML', 'CSS', 'JavaScript'],
         image: '',
         link: '',
         mockup: 'grid'
@@ -183,8 +152,8 @@ const DEFAULT_CONTENT = {
     steps: [
       { title: { ar: 'التخطيط والتحليل', en: 'Planning' }, desc: { ar: 'تحديد الهدف والجمهور والمحتوى، وحصر الصفحات والوظائف قبل بدء أي عمل تصميمي.', en: 'Defining the objective, audience and content, and mapping pages and features before any design work begins.' } },
       { title: { ar: 'التصميم', en: 'Design' }, desc: { ar: 'إعداد نموذج أولي ثم تصميم نهائي متجاوب، يُعتمد رسمياً قبل كتابة أول سطر من الكود.', en: 'A prototype followed by the final responsive design, formally approved before the first line of code.' } },
-      { title: { ar: 'التطوير', en: 'Development' }, desc: { ar: 'تنفيذ الواجهة ثم الخلفية وقاعدة البيانات، مع اختبار مستمر على المتصفحات والأجهزة.', en: 'Front-end build, then backend and database, with continuous testing across browsers and devices.' } },
-      { title: { ar: 'الإطلاق والدعم', en: 'Launch & Support' }, desc: { ar: 'النشر على الخادم وتفعيل الأمان، ثم متابعة الأداء وتقديم الدعم الفني بعد الإطلاق.', en: 'Deployment and security setup, followed by performance monitoring and post-launch support.' } }
+      { title: { ar: 'التنفيذ والمراجعة', en: 'Build & Review' }, desc: { ar: 'تحويل التصميم إلى صفحات فعلية ومراجعة التنسيق والروابط والتجاوب على الشاشات المختلفة.', en: 'Turning the approved design into working pages and reviewing layout, links and responsiveness across screen sizes.' } },
+      { title: { ar: 'التسليم والإطلاق', en: 'Handover & Launch' }, desc: { ar: 'تسليم الملفات أو نشر الموقع حسب الاتفاق، مع توضيح ما يشمله التسليم وأي خدمات إضافية.', en: 'Handing over the files or publishing the website as agreed, with a clear explanation of what is included and any optional extras.' } }
     ]
   },
 
@@ -197,7 +166,7 @@ const DEFAULT_CONTENT = {
   contact: {
     eyebrow: { ar: 'تواصل', en: 'Contact' },
     heading: { ar: 'لنبدأ مشروعك القادم', en: 'Let’s start your next project' },
-    subtitle: { ar: 'نستقبل عدداً محدوداً من المشاريع شهرياً لضمان جودة التنفيذ. أرسل تفاصيل مشروعك وسنعود إليك خلال يوم عمل واحد.', en: 'We take on a limited number of projects each month to maintain delivery quality. Send your project details and we will reply within one business day.' },
+    subtitle: { ar: 'أرسل نبذة عن مشروعك والصفحات التي تحتاجها، وسأراجع التفاصيل وأرد عليك لمناقشة الخطوة التالية.', en: 'Tell me a little about your project and the pages you need. I will review the details and get back to you to discuss the next step.' },
     email: 'mohammed.webuk@gmail.com',
     whatsapp: ''
   },
