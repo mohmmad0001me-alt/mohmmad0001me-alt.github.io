@@ -1,10 +1,9 @@
 /* ===========================================================
    data.js — نظام البيانات المركزي
-   كل محتوى الموقع يُقرأ من هنا، ويمكن تعديله من لوحة الأدمن
+   المحتوى الافتراضي للنسخة العامة من الموقع
    =========================================================== */
 
-const STORAGE_KEY = 'crowncraft_site_content_v5';
-const AUTH_KEY = 'ahmed_site_auth';
+const STORAGE_KEY = 'crowncraft_site_content_v6';
 
 /* ---------- المحتوى الافتراضي ---------- */
 const DEFAULT_CONTENT = {
@@ -17,20 +16,18 @@ const DEFAULT_CONTENT = {
     'HTML',
     'CSS',
     'JavaScript',
-    'PHP',
-    'MySQL',
     'UI/UX',
-    'Responsive',
-    'SEO'
+    'Responsive Design',
+    'Mobile-first'
   ],
 
   hero: {
-    badge: { ar: 'متاح لمشاريع جديدة', en: 'Available for new projects' },
-    title1: { ar: 'مواقع ويب كاملة', en: 'Complete websites' },
-    title2: { ar: 'من الألف إلى الياء', en: 'from A to Z' },
+    badge: { ar: 'متاح لمشاريع مختارة', en: 'Open for selected projects' },
+    title1: { ar: 'مواقع تخدم', en: 'Websites built' },
+    title2: { ar: 'أهداف أعمالك', en: 'around your business' },
     subtitle: {
-      ar: 'استوديو تصميم وتطوير مواقع الويب. نبني مواقع سريعة وآمنة ومتوافقة مع جميع الأجهزة، ونتولّى المشروع من مرحلة التخطيط حتى الإطلاق والدعم بعد النشر.',
-      en: 'A web design and development studio. We build fast, secure, responsive websites — handling every stage from planning through launch and post-launch support.'
+      ar: 'أصمم وأطوّر مواقع تعريفية وصفحات هبوط واضحة ومتجاوبة، تساعد عملاءك على فهم خدماتك والتواصل معك بسهولة. تعمل مباشرة معي من أول نقاش حتى التسليم.',
+      en: 'I design and build clear, responsive business websites and landing pages that help customers understand your services and contact you easily. You work directly with me from the first conversation to handover.'
     },
     ctaPrimary: { ar: 'استعرض الأعمال', en: 'View selected work' },
     ctaSecondary: { ar: 'تواصل معي', en: 'Get in touch' },
@@ -112,12 +109,13 @@ const DEFAULT_CONTENT = {
   work: {
     eyebrow: { ar: 'نماذج تصميمية', en: 'Concept projects' },
     heading: { ar: 'أفكار ونماذج تجريبية', en: 'Explorations & concepts' },
+    intro: { ar: 'هذه نماذج تصميمية توضيحية وليست مشاريع عملاء. أستخدمها لعرض أسلوبي في تنظيم الصفحات وبناء الواجهات.', en: 'These are illustrative concepts, not client projects. They demonstrate my approach to page structure and interface design.' },
     projects: [
       {
         id: 'p1',
         tag: 'E-commerce',
         title: { ar: 'نموذج متجر إلكتروني', en: 'E-commerce Concept' },
-        desc: { ar: 'تصور واجهة متجر إلكتروني يوضح طريقة عرض المنتجات والتنقل بين الأقسام.', en: 'A storefront interface concept showing product presentation and clear category navigation.' },
+        desc: { ar: 'نموذج تجريبي لواجهة متجر يوضح تنظيم المنتجات والتنقل بين الأقسام؛ ليس مشروع عميل.', en: 'An experimental storefront concept showing product organization and category navigation; not a client project.' },
         tech: ['HTML', 'CSS', 'JavaScript'],
         image: '',
         link: '',
@@ -127,7 +125,7 @@ const DEFAULT_CONTENT = {
         id: 'p2',
         tag: 'Corporate',
         title: { ar: 'نموذج موقع عقاري', en: 'Real Estate Concept' },
-        desc: { ar: 'تصور لموقع عقاري يعرض الوحدات بترتيب واضح مع تجربة تصفح سهلة.', en: 'A real-estate website concept with clearly organized listings and a simple browsing experience.' },
+        desc: { ar: 'نموذج تجريبي لموقع عقاري يركز على عرض الوحدات بوضوح وسهولة التصفح؛ ليس مشروع عميل.', en: 'An experimental real-estate concept focused on clear listings and easy browsing; not a client project.' },
         tech: ['HTML', 'CSS', 'JavaScript'],
         image: '',
         link: '',
@@ -137,7 +135,7 @@ const DEFAULT_CONTENT = {
         id: 'p3',
         tag: 'Web Application',
         title: { ar: 'نموذج نظام حجوزات', en: 'Booking System Concept' },
-        desc: { ar: 'تصور لواجهة نظام حجوزات يوضح خطوات الحجز ولوحة معلومات مبسطة.', en: 'A booking interface concept illustrating the booking flow and a simple dashboard.' },
+        desc: { ar: 'نموذج تجريبي لواجهة حجوزات يوضح تدفق الحجز ولوحة معلومات مبسطة؛ ليس مشروع عميل.', en: 'An experimental booking interface showing a sample booking flow and simple dashboard; not a client project.' },
         tech: ['HTML', 'CSS', 'JavaScript'],
         image: '',
         link: '',
@@ -166,7 +164,7 @@ const DEFAULT_CONTENT = {
   contact: {
     eyebrow: { ar: 'تواصل', en: 'Contact' },
     heading: { ar: 'لنبدأ مشروعك القادم', en: 'Let’s start your next project' },
-    subtitle: { ar: 'أرسل نبذة عن مشروعك والصفحات التي تحتاجها، وسأراجع التفاصيل وأرد عليك لمناقشة الخطوة التالية.', en: 'Tell me a little about your project and the pages you need. I will review the details and get back to you to discuss the next step.' },
+    subtitle: { ar: 'أرسل نبذة عن مشروعك والصفحات التي تحتاجها والموعد المتوقع، وسأراجع التفاصيل وأرد عليك لمناقشة نطاق العمل والتكلفة.', en: 'Tell me about your project, the pages you need and your preferred timeline. I will review the details and reply to discuss the scope and pricing.' },
     email: 'mohammed.webuk@gmail.com',
     whatsapp: ''
   },
